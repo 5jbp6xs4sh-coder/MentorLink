@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fundo circular azul claro -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0" />
+    <!-- Letra M branca -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,72L28,36L38,36L54,58L70,36L80,36L80,72L70,72L70,52L54,74L38,52L38,72Z" />
+</vector>

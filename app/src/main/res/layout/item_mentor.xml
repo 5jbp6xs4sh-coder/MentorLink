@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/branco">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Linha superior: Avatar + Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Avatar -->
+            <ImageView
+                android:id="@+id/img_avatar_mentor"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_avatar"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:padding="14dp" />
+
+            <!-- Dados mentor -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:id="@+id/tv_nome_mentor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nome do Mentor"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/texto_primario" />
+
+                <TextView
+                    android:id="@+id/tv_curso_mentor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ciência da Computação"
+                    android:textSize="13sp"
+                    android:textColor="@color/texto_secundario"
+                    android:layout_marginTop="2dp" />
+
+                <TextView
+                    android:id="@+id/tv_especialidade_mentor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Especialidade"
+                    android:textSize="12sp"
+                    android:textColor="@color/azul_claro"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+
+            <!-- Badge período -->
+            <TextView
+                android:id="@+id/tv_periodo_mentor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8° período"
+                android:textSize="11sp"
+                android:textColor="@color/azul_escuro"
+                android:background="@drawable/bg_status_agendado"
+                android:padding="6dp" />
+
+        </LinearLayout>
+
+        <!-- Divisor -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Rating + Botão -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@android:drawable/star_on" />
+
+            <TextView
+                android:id="@+id/tv_avaliacao_mentor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4.8"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_primario"
+                android:layout_marginStart="4dp" />
+
+            <TextView
+                android:id="@+id/tv_total_mentorias"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="• 12 mentorias"
+                android:textSize="13sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btn_agendar"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Agendar"
+                android:textSize="13sp"
+                android:textColor="@color/branco"
+                android:background="@drawable/bg_button_primary"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

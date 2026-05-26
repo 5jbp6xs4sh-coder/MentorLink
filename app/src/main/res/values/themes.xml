@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MentorLink" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_escuro</item>
+        <item name="colorPrimaryVariant">@color/azul_medio</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorSecondary">@color/azul_claro</item>
+        <item name="colorOnSecondary">@color/branco</item>
+        <item name="android:statusBarColor">@color/azul_escuro</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <!-- Campos de texto: texto e hint sempre escuros -->
+        <item name="colorOnSurface">@color/texto_primario</item>
+        <item name="colorOnBackground">@color/texto_primario</item>
+        <item name="android:textColorPrimary">@color/texto_primario</item>
+        <item name="android:textColorSecondary">@color/texto_secundario</item>
+        <item name="android:editTextColor">@color/texto_primario</item>
+        <item name="android:textColorHint">@color/campo_hint</item>
+    </style>
+
+    <style name="Theme.MentorLink.NoActionBar" parent="Theme.MentorLink">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.MentorLink.Splash" parent="Theme.MentorLink">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/azul_escuro</item>
+    </style>
+
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/branco</item>
+    </style>
+
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/azul_escuro</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <style name="ButtonSecondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/azul_escuro</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textColor">@color/azul_escuro</item>
+    </style>
+
+    <!-- TextInputLayout com hint e borda visíveis -->
+    <style name="CampoTexto" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/campo_borda</item>
+        <item name="hintTextColor">@color/azul_escuro</item>
+        <item name="android:textColorHint">@color/campo_hint</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxBackgroundColor">@color/branco</item>
+    </style>
+
+    <style name="TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/campo_borda</item>
+        <item name="hintTextColor">@color/azul_escuro</item>
+        <item name="android:textColorHint">@color/campo_hint</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxBackgroundColor">@color/branco</item>
+    </style>
+</resources>

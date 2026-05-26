@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta principal -->
+    <color name="azul_escuro">#0D47A1</color>
+    <color name="azul_claro">#1976D2</color>
+    <color name="azul_medio">#1565C0</color>
+    <color name="branco">#FFFFFF</color>
+
+    <!-- Fundos -->
+    <color name="cinza_claro">#FFFFFF</color>
+    <color name="fundo_card">#FFFFFF</color>
+    <color name="fundo_pagina">#F0F4FF</color>
+
+    <!-- Textos — alto contraste -->
+    <color name="texto_primario">#111827</color>
+    <color name="texto_secundario">#374151</color>
+    <color name="cinza_escuro">#111827</color>
+    <color name="cinza_texto">#374151</color>
+
+    <!-- Status -->
+    <color name="verde">#15803D</color>
+    <color name="vermelho">#DC2626</color>
+    <color name="amarelo">#B45309</color>
+
+    <!-- Campos de texto -->
+    <color name="campo_borda">#1976D2</color>
+    <color name="campo_hint">#374151</color>
+    <color name="campo_texto">#111827</color>
+
+    <!-- Misc -->
+    <color name="sombra">#1A000000</color>
+    <color name="primary">#0D47A1</color>
+    <color name="primary_dark">#0A3880</color>
+    <color name="accent">#1976D2</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="divisor">#E5E7EB</color>
+</resources>
